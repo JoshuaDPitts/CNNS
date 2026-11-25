@@ -1,0 +1,24 @@
+{
+  "title": "Code and empirical dataset for: Batch normalisation explains the accuracy gap between plain and branched convolutional networks while architecture design determines efficiency",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Fischer, Manfred M.",
+      "affiliation": "Department of Socioeconomics, Vienna University of Economics and Business, Vienna, Austria"
+    },
+    {
+      "name": "Pitts, Joshua D.",
+      "affiliation": "Boston University, Boston, MA, USA"
+    }
+  ],
+  "keywords": [
+    "Convolutional neural networks",
+    "Batch normalisation",
+    "Residual networks",
+    "Network depth",
+    "Computational efficiency",
+    "Image classification"
+  ],
+  "description": "PyTorch training harness, closed-form nominal and effective-depth calculators, complete 55-run / 11,000-epoch empirical measurements on enlarged CIFAR-10 (224 x 224), checkpoint logit verification summaries, deterministic statistical scripts, and figure generators."
+}

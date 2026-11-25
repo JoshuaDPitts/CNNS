@@ -1,0 +1,52 @@
+{
+  "training_environment": {
+    "gpu_hardware": "NVIDIA L4 (24 GB GDDR6, Ada Lovelace)",
+    "container_base": "nvidia/cuda:12.9.1-cudnn-devel-ubuntu24.04",
+    "os": "Ubuntu 24.04 LTS (x86_64)",
+    "python": "3.12.3",
+    "pytorch": "2.2.0",
+    "torchvision": "0.17.0",
+    "cuda_runtime": "12.9.1 (cudart 12.9.79)",
+    "cudnn": "9.10.2.21",
+    "nvidia_driver_bn_campaign": "595.71.05",
+    "nvidia_driver_preceding_campaign": "570.x",
+    "numpy": "1.26.4",
+    "ray_tune": "2.49.2",
+    "nvidia_ml_py": "12.535.133",
+    "psutil": "5.9.8",
+    "determinism_settings": {
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "use_deterministic_algorithms": false,
+      "dataloader_num_workers": 0,
+      "dataloader_drop_last": false
+    },
+    "mixed_precision": {
+      "autocast_dtype": "float16",
+      "grad_scaler_init_scale": 65536.0,
+      "grad_scaler_growth_factor": 2.0,
+      "grad_scaler_backoff_factor": 0.5,
+      "grad_scaler_growth_interval": 2000
+    },
+    "train_script_sha256": "c6df6b9f3acab333386be772e62847918ee9f88dbaf6c4c499aec8a388778264"
+  },
+  "profiling_and_analysis_environment": {
+    "python": "3.13.7",
+    "numpy": "1.26.4",
+    "scipy": "1.13+",
+    "thop": "0.1.1-2209072238",
+    "thop_counted_leaf_modules": [
+      "Conv2d",
+      "Linear",
+      "BatchNorm2d",
+      "AdaptiveAvgPool2d"
+    ],
+    "thop_zero_mac_operations": [
+      "MaxPool2d",
+      "ReLU",
+      "Dropout",
+      "residual_addition",
+      "channel_concatenation"
+    ]
+  }
+}

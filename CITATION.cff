@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it using the metadata below."
+title: "Batch normalisation explains the accuracy gap between plain and branched convolutional networks while architecture design determines efficiency"
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2026-11-30"
+repository-code: "https://github.com/JoshuaDPitts/CNNS"
+authors:
+  - family-names: "Fischer"
+    given-names: "Manfred M."
+    affiliation: "Department of Socioeconomics, Vienna University of Economics and Business"
+    email: "manfred.fischer@wu.ac.at"
+  - family-names: "Pitts"
+    given-names: "Joshua D."
+    affiliation: "Boston University"
+keywords:
+  - "Convolutional neural networks"
+  - "Batch normalisation"
+  - "Residual networks"
+  - "Network depth"
+  - "Computational efficiency"
+  - "Image classification"
