@@ -1,5 +1,7 @@
 # Batch Normalisation, Effective Depth, and Architecture Design in Convolutional Neural Networks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24790649.svg)](https://doi.org/10.5281/zenodo.24790649)
+
 **Authors:** Manfred M. Fischer<sup>1,*</sup> and Joshua D. Pitts<sup>2</sup>  
 <sup>1</sup>Department of Socioeconomics, Vienna University of Economics and Business (WU Wien), Vienna, Austria  
 <sup>2</sup>Boston University, Boston, MA, USA  
